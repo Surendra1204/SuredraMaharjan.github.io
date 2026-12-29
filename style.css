@@ -413,4 +413,6 @@ a.chip:hover { border-color: var(--accent); color: var(--accent); text-decoratio
 .xh-grid .hl-fig { display: flex; flex-direction: column; gap: 8px; }
 .xh-grid .hl-fig .hl-region { order: -1; position: static; box-shadow: none; backdrop-filter: none; }
 .xh-grid .hl-zoom img { height: auto; aspect-ratio: 5 / 3; }
-.xh-grid .hl-card:last-child:nth-child(odd) { grid-column: 1 / -1; } /* an odd last card fills its row */
+#xhGrid .hl-card:not(:has(.hl-fig)) { align-self: start; } /* no tall blank card beside a figure */
+:has(> #xhGrid) { container: xh / inline-size; }
+@container xh (min-width: 1048px) { #xhGrid .hl-card:last-child:nth-child(3n + 1) { grid-column: 1 / -1; } } /* alone in a three-column row */

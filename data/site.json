@@ -997,13 +997,13 @@
       "imageAlt": "Khimti flood hydrographs for the 100-year, 1,000-year and probable maximum floods"
     },
     {
-      "stat": "35 m",
-      "statLabel": "of water just below the dam within the first hour",
-      "title": "Dam-break flood peaks almost at once near the dam",
-      "text": "Flow reaches about 12.5 m/s just below the dam in the simulation.",
+      "stat": "83%",
+      "statLabel": "of the year's flow comes in June to September",
+      "title": "Monsoon flow shows why storage is needed",
+      "text": "Mean flow at the dam site is 17.9 m³/s (HEC-HMS). Gauge records from 2020–2022 show the same season, with higher flows.",
       "tag": "Kokhajor Storage, 63 MW",
-      "image": "assets/experience/kokhajor-dam-break.jpg",
-      "imageAlt": "Simulated water depth below the Kokhajor dam and at the river confluence after a dam break"
+      "image": "assets/experience/kokhajor-monthly-flow.jpg",
+      "imageAlt": "Mean monthly flow at the Kokhajor dam site from the model and from the river gauge"
     },
     {
       "stat": "4–7 hours",
@@ -1045,8 +1045,10 @@
       "stat": "20–65 MW",
       "statLabel": "across eight projects in Nepal",
       "title": "Hydraulic design from feasibility to detailed design",
-      "text": "Headworks, waterways, penstocks, surge shafts, spillways and powerhouses, with layouts, construction drawings and cost estimates.",
-      "tag": "Hydraulic structures"
+      "text": "Headworks, waterways, penstocks, surge shafts, spillways and powerhouses. Example: a 1.8 m penstock gives the lowest total cost for Kawadi-I (2021 study).",
+      "tag": "Hydraulic structures",
+      "image": "assets/experience/kawadi-penstock.jpg",
+      "imageAlt": "Kawadi-I penstock cost by diameter: total cost is lowest at 1.8 m"
     },
     {
       "stat": "FE Civil",
