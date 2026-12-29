@@ -416,3 +416,4 @@ a.chip:hover { border-color: var(--accent); color: var(--accent); text-decoratio
 #xhGrid .hl-card:not(:has(.hl-fig)) { align-self: start; } /* no tall blank card beside a figure */
 :has(> #xhGrid) { container: xh / inline-size; }
 @container xh (min-width: 1048px) { #xhGrid .hl-card:last-child:nth-child(3n + 1) { grid-column: 1 / -1; } } /* alone in a three-column row */
+#pHeadline { white-space: pre-line; } /* one title per line */

@@ -1,6 +1,6 @@
 {
   "name": "Surendra Maharjan",
-  "headline": "PhD Researcher",
+  "headline": "Water Resources Engineer\nPhD Researcher",
   "focus": [
     "Hydrology & Hydroclimate Extremes",
     "Machine Learning (Bayesian, NLP)"
@@ -24,8 +24,8 @@
     "linkedin": "https://www.linkedin.com/in/surendra-maharjan-a0271326b"
   },
   "about": [
-    "I'm a PhD researcher focused on hydroclimate extremes, water resources, and machine learning. My work combines remote sensing, reanalysis/climate datasets, and statistical learning to understand and predict droughts, floods, and compound events.",
-    "I'm especially interested in building reproducible, scalable workflows in Python/R and translating scientific results into practical tools for risk assessment and decision support."
+    "I'm a water resources engineer with 7 years of consulting experience on hydropower and dam projects in Nepal. My work covers hydrology, flood and dam-break modeling, reservoir studies and hydraulic design, from feasibility to detailed design.",
+    "I'm now a PhD researcher at Chapman University, where I combine remote sensing, climate data and machine learning to understand and predict droughts, floods and compound events, and to turn the results into practical tools for risk assessment and decision support."
   ],
   "topics": [
     "Hydroclimate extremes",
@@ -39,17 +39,17 @@
   ],
   "metrics": {
     "scholar": {
-      "citations": "265",
-      "hIndex": "10",
-      "i10": "11",
-      "updated": "2026-11-13",
+      "citations": "303",
+      "hIndex": "11",
+      "i10": "13",
+      "updated": "2026-12-29",
       "perYear": {
         "2021": 1,
         "2022": 1,
         "2023": 1,
         "2024": 3,
-        "2025": 60,
-        "2026": 190
+        "2025": 57,
+        "2026": 226
       }
     },
     "scopus": {
@@ -900,10 +900,9 @@
   },
   "contact": {
     "gmail": "geoecsurendramaharjan@gmail.com",
-    "phone": "+1 (657) 752-9648",
-    "location": "1509 E Culver Ave, Orange, CA 92866, USA",
-    "mapUrl": "https://www.google.com/maps/search/?api=1&query=1509%20E%20Culver%20Ave%2C%20Orange%2C%20CA%2092866%2C%20USA",
-    "mapQuery": "1509 E Culver Ave, Orange, CA 92866, USA",
+    "location": "Orange, California, USA",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Orange%2C%20California%2C%20USA",
+    "mapQuery": "Orange, California, USA",
     "city": "Orange, California, USA"
   },
   "highlights": [
@@ -1043,9 +1042,9 @@
     },
     {
       "stat": "20–65 MW",
-      "statLabel": "across eight projects in Nepal",
+      "statLabel": "across eight projects in Nepal, 2017–2020",
       "title": "Hydraulic design from feasibility to detailed design",
-      "text": "Headworks, waterways, penstocks, surge shafts, spillways and powerhouses. Example: a 1.8 m penstock gives the lowest total cost for Kawadi-I (2021 study).",
+      "text": "Headworks, waterways, penstocks, surge shafts, spillways and powerhouses. The chart is from a separate project, Kawadi-I (2021 study): a 1.8 m penstock gives the lowest total cost.",
       "tag": "Hydraulic structures",
       "image": "assets/experience/kawadi-penstock.jpg",
       "imageAlt": "Kawadi-I penstock cost by diameter: total cost is lowest at 1.8 m"
