@@ -1023,13 +1023,13 @@
       "imageAlt": "Maps of maximum flood depth and arrival time for the Kokhajor dam break"
     },
     {
-      "stat": "199 km²",
-      "statLabel": "flooded in the dam-break simulation",
-      "title": "Flood reaches the plains within hours",
-      "text": "Depth falls from 40 m at the dam to 7 m at 26 km downstream, where it peaks 4 hours after the breach.",
+      "stat": "85 m",
+      "statLabel": "dam height above the river bed",
+      "title": "Overall project layout",
+      "text": "A gravel and sand fill dam stores the Kankai River in eastern Nepal. A pressure shaft feeds the powerhouse, and a re-regulating reservoir evens out the releases downstream.",
       "tag": "Kankai Multipurpose, 60 MW",
-      "image": "assets/experience/kankai-dam-break.jpg",
-      "imageAlt": "Peak dam-break flood depth and time to peak with distance below the Kankai dam"
+      "image": "assets/experience/kankai-layout.jpg",
+      "imageAlt": "Satellite map of the Kankai project layout: the full reservoir on the left, and a close-up on the right showing the dam, spillway, pressure shaft, powerhouse, tunnels and re-regulating reservoir."
     },
     {
       "stat": "71% lower",
