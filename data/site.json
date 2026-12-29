@@ -122,7 +122,7 @@
         "Reservoir delta and sedimentation modeling for long-term storage capacity",
         "Site investigations, layout planning and technical reports for project approvals"
       ],
-      "projects": "Kankai Multipurpose (60 MW), Kokhajor Storage (63 MW), Khimti Those Siwalaya Storage (1,261 MW), Middle Inkhu (27.9 MW), Kawadi-I (23.74 MW)"
+      "projects": "Kankai Multipurpose (60 MW), Kokhajor Storage (104 MW), Khimti Those Siwalaya Storage (1,261 MW), Middle Inkhu (27.9 MW), Kawadi-I (23.74 MW)"
     },
     {
       "role": "Design / Civil Engineer",
@@ -1000,7 +1000,7 @@
       "statLabel": "of the year's flow comes in June to September",
       "title": "Monsoon flow shows why storage is needed",
       "text": "Mean flow at the dam site is 17.9 m³/s (HEC-HMS). Gauge records from 2020–2022 show the same season, with higher flows.",
-      "tag": "Kokhajor Storage, 63 MW",
+      "tag": "Kokhajor Storage, 104 MW",
       "image": "assets/experience/kokhajor-monthly-flow.jpg",
       "imageAlt": "Mean monthly flow at the Kokhajor dam site from the model and from the river gauge"
     },
@@ -1009,7 +1009,7 @@
       "statLabel": "until the flood reaches sites on the plains",
       "title": "Arrival times support emergency planning",
       "text": "Peak depths of 2.1 to 5.7 m at three downstream sites; hours counted from the start of the simulation.",
-      "tag": "Kokhajor Storage, 63 MW",
+      "tag": "Kokhajor Storage, 104 MW",
       "image": "assets/experience/kokhajor-plains.jpg",
       "imageAlt": "Simulated dam-break water depth at three sites on the plains"
     },
@@ -1018,7 +1018,7 @@
       "statLabel": "reached by the flood within 36 hours",
       "title": "Flood maps show where water arrives and when",
       "text": "Maximum depth and arrival time from a 2D HEC-RAS model with about 624,000 cells; areas deeper than 0.1 m.",
-      "tag": "Kokhajor Storage, 63 MW",
+      "tag": "Kokhajor Storage, 104 MW",
       "image": "assets/experience/kokhajor-flood-satellite.jpg",
       "imageAlt": "Maps of maximum flood depth and arrival time for the Kokhajor dam break"
     },
