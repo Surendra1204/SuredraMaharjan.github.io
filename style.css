@@ -404,3 +404,12 @@ a.chip:hover { border-color: var(--accent); color: var(--accent); text-decoratio
 .hl-fig .hl-region { color: var(--tone); }
 .hl-num { width: 36px; height: 30px; font-size: 15.5px; border-radius: 8px; }
 .hl-titlerow { gap: 9px; padding-top: 0; }
+
+/* experience highlights: the same cards, all visible, above the timeline */
+.xh { margin: 0 0 26px; }
+.xh-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 14px; }
+.xh-grid .hl-card { padding: 14px 12px 16px; }
+.xh-grid .hl-region { margin-left: 4px; color: var(--tone); background: color-mix(in srgb, var(--tone) 12%, transparent); }
+.xh-grid .hl-fig { display: flex; flex-direction: column; gap: 8px; }
+.xh-grid .hl-fig .hl-region { order: -1; position: static; box-shadow: none; backdrop-filter: none; }
+.xh-grid .hl-zoom img { height: auto; aspect-ratio: 5 / 3; }

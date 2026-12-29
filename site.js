@@ -163,7 +163,7 @@
       box.className = 'lightbox';
       box.innerHTML = '<button type="button" class="lb-x" aria-label="Close">✕</button><img alt=""><p class="lb-cap"></p>';
       document.body.appendChild(box);
-      $('hlGrid').addEventListener('click', e => {
+      document.addEventListener('click', e => { // figures in both highlight sets
         const b = e.target.closest('.hl-zoom'); if (!b) return;
         const im = box.querySelector('img'); im.src = b.dataset.img; im.alt = b.dataset.alt;
         box.querySelector('.lb-cap').innerHTML = `${esc(b.dataset.alt)}${b.dataset.credit ? ` · ${b.dataset.credit}` : ''}`;
@@ -343,6 +343,24 @@
       ${e.projects ? `<div class="tl-projects"><b>Key projects:</b> ${esc(e.projects)}</div>` : ''}
       </div>${withMap ? smallMap(name(e), e.place) : ''}</li>`).join('');
     const edu = s.education || [], exp = s.experience || [];
+    // Experience highlights: results (with the paper's figure) first, then main projects; all shown at once
+    const XH = (s.experienceHighlights || []).filter(h => h.title);
+    if (XH.length) {
+      $('xhGrid').innerHTML = XH.map((h, i) => {
+        const p = h.doi && (s.publications || []).find(x => String(x.doi || '').toLowerCase() === h.doi.toLowerCase());
+        const cite = p ? `${esc(p.authors[0].trim().split(/\s+/).pop())}${p.authors.length > 1 ? ' et al.' : ''} (${p.year}), <i>${esc(p.venue)}</i>` : '';
+        const tag = h.tag ? `<span class="hl-region">${esc(h.tag)}</span>` : '';
+        const alt = esc(h.imageAlt || h.title);
+        return `<article class="hl-card${h.image ? ' has-img' : ''} tone-${i % 3}">
+        ${h.image ? `<figure class="hl-fig"><button type="button" class="hl-zoom" data-img="${esc(h.image)}" data-alt="${alt}" data-credit="${esc(cite ? 'Figure: ' + cite : '')}" aria-label="Enlarge figure: ${alt}"><img src="${esc(h.image)}" alt="${alt}" loading="lazy" decoding="async"></button>${tag}</figure>` : tag}
+        <div class="hl-titlerow"><span class="hl-num" aria-hidden="true">${String(i + 1).padStart(2, '0')}</span><h4>${esc(h.title)}</h4></div>
+        ${h.stat ? `<div class="hl-stat"><b>${esc(h.stat)}</b><span>${esc(h.statLabel || '')}</span></div>` : ''}
+        ${h.text ? `<p>${esc(h.text)}</p>` : ''}
+        ${h.doi ? `<a class="hl-src" href="https://doi.org/${esc(h.doi)}" target="_blank" rel="noopener" title="${esc(p ? p.title : 'Read the paper')}">${cite || 'Read the paper'} ↗</a>` : ''}
+      </article>`;
+      }).join('');
+      $('expHighlights').hidden = false;
+    }
     $('eduList').innerHTML = tl(edu, e => [e.degree, e.field].filter(Boolean).join(', '), e => e.institution || '', e => e.institution, true);
     $('expList').innerHTML = tl(exp, e => e.role, e => e.org || '', e => String(e.org || '').split(',')[0], true);
     if (!edu.length) { $('education').hidden = true; document.querySelector('.nav a[href="#education"]').hidden = true; }
