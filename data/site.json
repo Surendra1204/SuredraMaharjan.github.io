@@ -970,24 +970,6 @@
   ],
   "experienceHighlights": [
     {
-      "stat": "0.48 million m³",
-      "statLabel": "of sediment in the first 5 years",
-      "title": "Reservoir delta forms at the upstream end",
-      "text": "Only 0.12% of live storage is lost, and almost all of the sediment settles in the top 1.3 km (HEC-RAS).",
-      "tag": "Khimti Those Siwalaya, 1,261 MW",
-      "image": "assets/experience/khimti-delta.jpg",
-      "imageAlt": "Sediment depth along the Khimti reservoir after five years of operation"
-    },
-    {
-      "stat": "2,507 m³/s",
-      "statLabel": "probable maximum flood (PMF) at the dam site",
-      "title": "Design floods sized with a rainfall-runoff model",
-      "text": "About 2.7 times the 100-year flood of 941 m³/s (HEC-HMS, NSE 0.71 in calibration and 0.69 in validation).",
-      "tag": "Khimti Those Siwalaya, 1,261 MW",
-      "image": "assets/experience/khimti-floods.jpg",
-      "imageAlt": "Khimti flood hydrographs for the 100-year, 1,000-year and probable maximum floods"
-    },
-    {
       "stat": "3,800 km²",
       "statLabel": "modeled in 12 sub-basins (SWAT)",
       "title": "Watershed model built from terrain",
@@ -1004,6 +986,15 @@
       "tag": "Khimti Those Siwalaya, 1,261 MW",
       "image": "assets/experience/khimti-calibration.jpg",
       "imageAlt": "Measured and modeled daily flow of the Khimti River in calibration and validation"
+    },
+    {
+      "stat": "2,507 m³/s",
+      "statLabel": "probable maximum flood (PMF) at the dam site",
+      "title": "Design floods sized with a rainfall-runoff model",
+      "text": "About 2.7 times the 100-year flood of 941 m³/s (HEC-HMS, NSE 0.71 in calibration and 0.69 in validation).",
+      "tag": "Khimti Those Siwalaya, 1,261 MW",
+      "image": "assets/experience/khimti-floods.jpg",
+      "imageAlt": "Khimti flood hydrographs for the 100-year, 1,000-year and probable maximum floods"
     },
     {
       "stat": "35 m",
