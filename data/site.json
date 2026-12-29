@@ -978,6 +978,15 @@
       "imageAlt": "Khimti flood hydrographs for the 100-year, 1,000-year and probable maximum floods"
     },
     {
+      "stat": "3,800 km²",
+      "statLabel": "modeled in 12 sub-basins (SWAT)",
+      "title": "Watershed model built from terrain",
+      "text": "Daily flow at the Khimti gauge: NSE 0.74 in calibration and 0.56 in validation. The dam site drains 238 km².",
+      "tag": "Khimti Those Siwalaya, 1,261 MW",
+      "image": "assets/experience/khimti-watershed.jpg",
+      "imageAlt": "Terrain, rivers and sub-basins of the Khimti watershed model"
+    },
+    {
       "stat": "35 m",
       "statLabel": "of water just below the dam within the first hour",
       "title": "Dam-break flood peaks almost at once near the dam",
@@ -994,6 +1003,15 @@
       "tag": "Kokhajor Storage, 63 MW",
       "image": "assets/experience/kokhajor-plains.jpg",
       "imageAlt": "Simulated dam-break water depth at three sites on the plains"
+    },
+    {
+      "stat": "545 km²",
+      "statLabel": "reached by the flood within 36 hours",
+      "title": "Flood maps show where water arrives and when",
+      "text": "Maximum depth and arrival time from a 2D HEC-RAS model with about 624,000 cells; areas deeper than 0.1 m.",
+      "tag": "Kokhajor Storage, 63 MW",
+      "image": "assets/experience/kokhajor-flood-map.jpg",
+      "imageAlt": "Maps of maximum flood depth and arrival time for the Kokhajor dam break"
     },
     {
       "stat": "199 km²",
