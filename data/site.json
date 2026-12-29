@@ -758,7 +758,7 @@
     }
   ],
   "reviewing": {
-    "totalReviews": 52,
+    "totalReviews": 58,
     "journals": [
       {
         "journal": "Applied Computing and Geosciences",
@@ -783,7 +783,7 @@
       {
         "journal": "Computers and Geosciences",
         "publisher": "Elsevier",
-        "reviews": 2
+        "reviews": 3
       },
       {
         "journal": "Green Technologies and Sustainability",
@@ -811,6 +811,11 @@
         "reviews": 2
       },
       {
+        "journal": "Applied Water Science",
+        "publisher": "Springer Nature",
+        "reviews": 1
+      },
+      {
         "journal": "BMC Research Notes",
         "publisher": "Springer Nature",
         "reviews": 2
@@ -818,7 +823,7 @@
       {
         "journal": "Communications Earth & Environment",
         "publisher": "Springer Nature",
-        "reviews": 1
+        "reviews": 2
       },
       {
         "journal": "Discover Applied Sciences",
@@ -843,10 +848,15 @@
       {
         "journal": "Environmental Management",
         "publisher": "Springer Nature",
-        "reviews": 3
+        "reviews": 4
       },
       {
         "journal": "Humanities and Social Sciences Communications",
+        "publisher": "Springer Nature",
+        "reviews": 1
+      },
+      {
+        "journal": "Nature Communications",
         "publisher": "Springer Nature",
         "reviews": 1
       },
@@ -863,7 +873,7 @@
       {
         "journal": "Scientific Reports",
         "publisher": "Springer Nature",
-        "reviews": 3
+        "reviews": 4
       },
       {
         "journal": "Stochastic Environmental Research and Risk Assessment",
@@ -886,7 +896,7 @@
         "reviews": 2
       }
     ],
-    "updated": "2026-11-13"
+    "updated": "2026-12-29"
   },
   "contact": {
     "gmail": "geoecsurendramaharjan@gmail.com",
@@ -981,10 +991,19 @@
       "stat": "3,800 km²",
       "statLabel": "modeled in 12 sub-basins (SWAT)",
       "title": "Watershed model built from terrain",
-      "text": "Daily flow at the Khimti gauge: NSE 0.74 in calibration and 0.56 in validation. The dam site drains 238 km².",
+      "text": "The Khimti basin is one part of the modeled watershed; the dam site drains 238 km².",
       "tag": "Khimti Those Siwalaya, 1,261 MW",
       "image": "assets/experience/khimti-watershed.jpg",
       "imageAlt": "Terrain, rivers and sub-basins of the Khimti watershed model"
+    },
+    {
+      "stat": "NSE 0.75",
+      "statLabel": "in both calibration and validation",
+      "title": "Model tested against measured river flow",
+      "text": "SWAT daily flow at the Khimti gauge, calibrated on 1995–2008 and checked on 2011–2017 (NSE of 1 is a perfect match).",
+      "tag": "Khimti Those Siwalaya, 1,261 MW",
+      "image": "assets/experience/khimti-calibration.jpg",
+      "imageAlt": "Measured and modeled daily flow of the Khimti River in calibration and validation"
     },
     {
       "stat": "35 m",
@@ -1010,7 +1029,7 @@
       "title": "Flood maps show where water arrives and when",
       "text": "Maximum depth and arrival time from a 2D HEC-RAS model with about 624,000 cells; areas deeper than 0.1 m.",
       "tag": "Kokhajor Storage, 63 MW",
-      "image": "assets/experience/kokhajor-flood-map.jpg",
+      "image": "assets/experience/kokhajor-flood-satellite.jpg",
       "imageAlt": "Maps of maximum flood depth and arrival time for the Kokhajor dam break"
     },
     {
